@@ -3,6 +3,22 @@ Union classifies territory according to a system of concentric rings radiating o
 
 - SOL//ANDES LINE
     - Aconcagua Station
+        - Sol
+        - Mercury
+        - ***Cradle***
+        - Luna
+        - Mars
+        - Jupiter
+        - Europa
+        - Ganymede
+        - Io
+        - Saturn
+        - Encaladus
+        - Rhea
+        - Titan
+        - Uranus
+        - Oberon
+        - Titania
     - Cerro Bonete Station
     - Galán Station
 - RING 1//ROCKY MOUNTAIN LINE
@@ -20,7 +36,7 @@ Union classifies territory according to a system of concentric rings radiating o
 - [RING 4//ATLAS LINE](./ring4_atlas_line.md)
     - Toubkal Station
     - [Ouanoukrim Station](./blink_stations/Ouanoukrim.md)
-        - [Hercynia](../rings/blink_stations/celestial_bodies/Hercynia.md)
+        - [Hercynia \<planet\>](../rings/blink_stations/celestial_bodies/Hercynia.md)
     - M’Goun Station
 - RING 5//HIMALAYA LINE
     - Everest Station
