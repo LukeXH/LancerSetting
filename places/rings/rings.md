@@ -1,4 +1,4 @@
-# Rings
+# UNION SPACE
 Union classifies territory according to a system of concentric rings radiating out from Sol. The rings are concentric: the farther they lie from Cradle, the larger they are. Each ring is named after one of Cradle’s mountain ranges. Blink stations are named after peaks found in these mountain ranges.
 
 - SOL//ANDES LINE
@@ -17,10 +17,10 @@ Union classifies territory according to a system of concentric rings radiating o
     - Manaraga Station
     - Elbrus Station
     - Iremel Station
-- RING 4//ATLAS LINE
+- [RING 4//ATLAS LINE](./ring4_atlas_line.md)
     - Toubkal Station
-    - Ouanoukrim Station
-        - [Hercynia](../places/celestial_bodies/Hercynia.md)
+    - [Ouanoukrim Station](./blink_stations/Ouanoukrim.md)
+        - [Hercynia](../rings/blink_stations/celestial_bodies/Hercynia.md)
     - M’Goun Station
 - RING 5//HIMALAYA LINE
     - Everest Station
@@ -46,7 +46,12 @@ Union classifies territory according to a system of concentric rings radiating o
     - Rainier Station
     - Adams Station
     - Hood Station
-- RING 11//ANNAMITE LINE
+- [RING 11//ANNAMITE LINE][r11]
     - Phou Bia Station
     - Phu Xai Lai Leng Station
     - Ngọc Linh Station
+
+[r11]: ../README.md
+
+## Map
+![Neat Map!](../../images/Union%20Space%20Map%20v3.png "Janderscore's map of Union Space")

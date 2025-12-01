@@ -1,3 +1,0 @@
-# Hercynia
-
-Ring: 
